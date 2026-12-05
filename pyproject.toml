@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semver"
+version = "0.1.0"
+description = "A Semantic Versioning (SemVer 2.0.0) toolkit: parse, compare, sort, bump and check version ranges."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ruizhao Zheng" }]
+keywords = ["semver", "semantic-versioning", "version", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+semver = "semver.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/zhengas2o3/semver"
+Repository = "https://github.com/zhengas2o3/semver"
+Issues = "https://github.com/zhengas2o3/semver/issues"
+
+[tool.setuptools.packages.find]
+include = ["semver*"]
